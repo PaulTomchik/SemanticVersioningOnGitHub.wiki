@@ -1,2 +1,2 @@
 Sources:
-* [https://git-scm.com/book/en/v2/Git-Basics-Tagging](Git docs)
+* [Git docs](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
