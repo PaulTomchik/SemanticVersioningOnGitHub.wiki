@@ -98,9 +98,18 @@ $ git checkout -b version2 v2.0.0
 Switched to a new branch 'version2'
 ```
 
-### Checking out
+## Pulling
 
+From [Git Tip of the Week: Tags](http://alblue.bandlem.com/2011/04/git-tip-of-week-tags.html)
 
+For pulling, any tags associated with your current branch
+will be fetched when you check it out.
+This may result in not having all the tags
+in your local repository that the remote repository has.
+
+If you'd like to fetch them all, you can do
+`git fetch --tags` to pull them all in,
+or `git fetch tag` to pull a single one.
 
 ## Further Reading
 
