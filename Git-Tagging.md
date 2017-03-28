@@ -83,9 +83,24 @@ This will transfer all of your tags to the remote server that are not already th
 git push origin --tags
 ```
 
-## Checking out Tags
+## Checking Out Tags
 
 You can’t really check out a tag in Git, since they can’t be moved around.
+
+### Creating a New Branch
+
+If you want to put a version of your repository in your working directory
+that looks like a specific tag, you can create a new branch
+at a specific tag with `git checkout -b [branchname] [tagname]`
+
+```
+$ git checkout -b version2 v2.0.0
+Switched to a new branch 'version2'
+```
+
+### Checking out
+
+
 
 ## Further Reading
 
